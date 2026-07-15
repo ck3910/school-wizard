@@ -1,0 +1,13 @@
+{
+  "name": "School Wizard",
+  "short_name": "School Wizard",
+  "description": "A step-by-step school preparation wizard.",
+  "lang": "ja",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffdf9",
+  "theme_color": "#5a63d8",
+  "icons": [
+    { "src": "icons/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
